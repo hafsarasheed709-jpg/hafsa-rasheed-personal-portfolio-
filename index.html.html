@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hafsa Rasheed | Mathematics & Machine Learning</title>
+<meta name="description" content="Portfolio of Hafsa Rasheed, Mathematics and Machine Learning professional based in Multan, focused on solving real business problems with data.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#050d1f;--bg2:#0a1830;--card:#0e2142;--line:#1d3a6b;--blue:#4da3ff;--blue2:#7cc0ff;--tx:#eaf2ff;--mut:#9db4d6;--ok:#34d399;--mid:#fbbf24;--bad:#f87171}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}
+body{font:16px/1.65 Inter,system-ui,sans-serif;background:var(--bg);color:var(--tx);overflow-x:hidden}
+a{color:var(--blue2);text-decoration:none}h1,h2,h3{line-height:1.2}
+section{padding:90px 6%;max-width:1200px;margin:auto}
+.eyebrow{color:var(--blue);font-weight:600;letter-spacing:.14em;text-transform:uppercase;font-size:.78rem}
+h2{font-size:clamp(1.6rem,3.5vw,2.4rem);margin:6px 0 14px}.lead{color:var(--mut);max-width:720px;margin-bottom:28px}
+nav{position:fixed;inset:0 0 auto;z-index:50;display:flex;justify-content:space-between;align-items:center;padding:14px 6%;background:#050d1fcc;backdrop-filter:blur(10px);border-bottom:1px solid #1d3a6b66}
+.logo{font-weight:800;font-size:1.15rem;color:#fff}.logo b{color:var(--blue)}
+nav ul{display:flex;gap:20px;list-style:none;padding:0;flex-wrap:wrap}nav ul a{color:var(--mut);font-size:.9rem}nav ul a:hover{color:#fff}
+#mb{display:none;background:none;border:0;color:#fff;font-size:1.5rem}
+.btn{display:inline-block;padding:12px 24px;border-radius:30px;background:linear-gradient(135deg,#2b7de9,#4da3ff);color:#fff;font-weight:600;border:0;cursor:pointer;transition:.25s;box-shadow:0 6px 24px #2b7de955}
+.btn:hover{transform:translateY(-3px)}.btn.o{background:none;border:1px solid var(--blue);box-shadow:none;color:var(--blue2)}
+#hero{min-height:100vh;display:flex;flex-direction:column;justify-content:center;position:relative;max-width:none;overflow:hidden;background:radial-gradient(ellipse at 70% 20%,#12356b,var(--bg) 65%)}
+#hc{position:absolute;inset:0;width:100%;height:100%}
+.hin{position:relative;max-width:1200px;margin:auto;width:100%}
+#hero h1{font-size:clamp(2.6rem,8vw,5.2rem);font-weight:800;margin:10px 0}#hero h1 span{background:linear-gradient(90deg,#fff,var(--blue));-webkit-background-clip:text;background-clip:text;color:transparent}
+.sub{font-size:1.2rem;color:var(--blue2);font-weight:500}.tag{color:var(--mut);margin:8px 0 18px;font-size:1.05rem}
+.pills{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0 26px}.pill{padding:6px 14px;border:1px solid var(--line);border-radius:20px;font-size:.85rem;color:var(--mut);background:#0e214288}
+.fm{font-family:'Cambria Math',Georgia,serif;font-size:1.6rem;color:var(--blue2);animation:fl 4s ease-in-out infinite;display:inline-block;margin-top:24px}
+@keyframes fl{50%{transform:translateY(-10px)}}
+.grid{display:grid;gap:20px}.g3{grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}.g2{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+.card{background:linear-gradient(160deg,var(--card),#0a1a35);border:1px solid var(--line);border-radius:16px;padding:24px;transition:.3s}
+.card:hover{transform:translateY(-6px);border-color:var(--blue);box-shadow:0 16px 40px #2b7de933}
+.chip{display:inline-block;padding:4px 12px;margin:3px;border-radius:14px;background:#12356b88;border:1px solid var(--line);font-size:.82rem;color:var(--blue2)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:16px;margin:30px 0}.stat{text-align:center}.stat b{font-size:2.3rem;color:var(--blue)}.stat span{display:block;color:var(--mut);font-size:.85rem}
+.num{font-size:2rem;font-weight:800;color:#1d3a6b}.rv{opacity:0;transform:translateY(30px);transition:1s}.rv.in{opacity:1;transform:none}
+.note{font-size:.82rem;color:var(--mut);border-left:3px solid var(--blue);padding:6px 12px;margin-top:14px;background:#0e214266}
+.sim{display:grid;grid-template-columns:1fr 1.1fr;gap:24px}@media(max-width:850px){.sim{grid-template-columns:1fr}nav ul{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;background:#050d1ff5;padding:16px 6%}nav ul.o{display:flex}#mb{display:block}}
+.sl{margin-bottom:18px}.sl label{display:flex;justify-content:space-between;font-size:.9rem;color:var(--mut)}.sl b{color:#fff}
+input[type=range]{width:100%;accent-color:var(--blue);height:28px}
+.gw{text-align:center}.gw svg{width:100%;max-width:300px}#nd{transition:transform .8s cubic-bezier(.3,1.4,.5,1);transform-origin:100px 100px}#gf{transition:stroke-dashoffset .8s,stroke .5s}
+#sc{font-size:2.4rem;font-weight:800}#bd{display:inline-block;padding:4px 16px;border-radius:20px;font-weight:700;margin:4px 0 10px}
+.kp{display:flex;gap:12px;justify-content:center;margin-bottom:10px}.kp div{background:#0a1a35;border:1px solid var(--line);border-radius:12px;padding:8px 16px;font-size:.8rem;color:var(--mut)}.kp b{display:block;color:#fff;font-size:1.2rem}
+.act{background:#12356b55;border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin-top:10px;font-size:.92rem}
+.pipe{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:24px 0}
+.ps{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px;font-size:.8rem;color:var(--mut);position:relative;transition:.4s}.ps b{display:block;color:#fff;font-size:.9rem}.ps.on{border-color:var(--blue);box-shadow:0 0 18px #4da3ff66;transform:translateY(-4px)}
+.bars div.r{display:grid;grid-template-columns:130px 1fr 40px;gap:8px;align-items:center;font-size:.8rem;color:var(--mut);margin:7px 0}.tr{height:10px;background:#0a1a35;border-radius:6px;overflow:hidden}.tr i{display:block;height:100%;background:linear-gradient(90deg,#2b7de9,#7cc0ff);transition:width .6s;width:0}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0}.tabs button{background:#0a1a35;color:var(--mut);border:1px solid var(--line);border-radius:16px;padding:4px 12px;cursor:pointer;font-size:.78rem}.tabs button.on{background:var(--blue);color:#fff}
+canvas.ch{width:100%;height:210px;display:block}
+svg text{font-family:Inter,sans-serif}.nd rect{fill:var(--card);stroke:var(--line);stroke-width:1.5;transition:.4s}.nd text{fill:var(--tx);font-size:12px;text-anchor:middle}.nd.on rect{stroke:var(--blue);fill:#12356b;filter:drop-shadow(0 0 8px #4da3ff)}
+.ed{stroke:var(--line);stroke-width:2;fill:none;transition:.4s}.ed.on{stroke:var(--blue);stroke-width:3}.el{fill:var(--mut);font-size:10px;text-anchor:middle}
+.lf.Low rect{stroke:var(--ok)}.lf.Moderate rect{stroke:var(--mid)}.lf.High rect{stroke:var(--bad)}.lf.on.Low rect{fill:#0f4d3a}.lf.on.Moderate rect{fill:#5a4410}.lf.on.High rect{fill:#5c1d1d}
+.wf{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:center}.wf button{background:var(--card);border:1px solid var(--line);color:var(--mut);border-radius:12px;padding:12px 14px;cursor:pointer;font:600 .85rem Inter;transition:.4s}.wf button.on{border-color:var(--blue);color:#fff;box-shadow:0 0 20px #4da3ff77;transform:scale(1.07)}.wf span{color:var(--blue)}
+#wd{text-align:center;color:var(--mut);margin-top:16px;min-height:3em}
+.tl{border-left:2px solid var(--blue);padding-left:20px}
+footer{text-align:center;padding:30px;color:var(--mut);font-size:.85rem;border-top:1px solid var(--line)}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+dialog{background:var(--card);color:var(--tx);border:1px solid var(--line);border-radius:16px;width:92%;max-width:820px;padding:22px;margin:auto}dialog::backdrop{background:#000a}</style></head><body>
+<nav><a class="logo" href="#hero">Hafsa<b>.</b>Rasheed</a><button id="mb" aria-label="Menu">☰</button>
+<ul id="nv"><li><a href="#about">About</a></li><li><a href="#education">Education</a></li><li><a href="#experience">Experience</a></li><li><a href="#projects">Projects</a></li><li><a href="#sim">ML Simulator</a></li><li><a href="#lab">Math &amp; ML Lab</a></li><li><a href="#apps">Apps</a></li><li><a href="#reports">Report</a></li><li><a href="#skills">Skills</a></li><li><a href="#contact">Contact</a></li></ul></nav>
+
+<header id="hero"><canvas id="hc"></canvas><div class="hin" style="padding:0 6%">
+<div class="eyebrow">Portfolio</div><h1><span>Hafsa Rasheed</span></h1>
+<div class="sub">Mathematics &amp; Machine Learning Professional | AI &amp; Data Analysis</div>
+<p class="tag">Turning mathematical thinking and data into practical solutions.</p>
+<div class="pills"><span class="pill">Intern — Bank Alfalah</span><span class="pill">BZU Multan</span><span class="pill">Multan, Pakistan</span></div>
+<a class="btn" href="#projects">View My Projects</a> <a class="btn o" href="#sim">Try the ML Simulator</a> <a class="btn o" href="https://www.linkedin.com/in/hafsa-rashid-a07909430" target="_blank" rel="noopener">Connect on LinkedIn</a><br>
+<span class="fm" id="fm">f : X → {0, 1}</span></div></header>
+
+<section id="about" class="rv"><div class="eyebrow">About Me</div><h2>Mathematics, with a practical purpose</h2>
+<p class="lead">I am a mathematics professional with a BS Mathematics background from Bahauddin Zakariya University, Multan, having completed 20+ courses, with a strong focus on Machine Learning, Artificial Intelligence, and Data Analysis. I use mathematical thinking to understand data and approach practical industry problems, with banking internship exposure at Bank Alfalah.</p>
+<div class="stats"><div class="stat"><b>20+</b><span>Courses completed</span></div><div class="stat"><b data-n="8">0</b><span>Key model features</span></div><div class="stat"><b data-n="7">0</b><span>Day prediction window</span></div><div class="stat"><b data-n="2">0</b><span>Risk classes (0 / 1)</span></div></div>
+<div class="eyebrow">Approach</div><h2>How I Think</h2><p class="lead">I focus on solving real problems, not only on learning algorithms.</p>
+<div class="grid g3"><div class="card"><div class="num">01</div><h3>Understand the Problem</h3><p class="lead" style="margin:0">Start with the business question and what a useful answer would look like.</p></div>
+<div class="card"><div class="num">02</div><h3>Analyze the Data</h3><p class="lead" style="margin:0">Explore patterns, relationships, and limitations before choosing a model.</p></div>
+<div class="card"><div class="num">03</div><h3>Build a Practical Solution</h3><p class="lead" style="margin:0">Turn the analysis into something people can actually use to decide.</p></div></div></section>
+
+<section id="education" class="rv"><div class="eyebrow">Education</div><h2>Academic Background</h2>
+<div class="card"><div class="eyebrow">Degree Program</div><h3>BS Mathematics</h3><p class="lead" style="margin:0">Bahauddin Zakariya University (BZU), Multan</p></div>
+<div id="experience" style="padding-top:70px"><div class="eyebrow">Internship / Experience</div><h2>Professional Exposure</h2>
+<div class="tl"><div class="eyebrow">Internship · Duration: 15 July 2026 – 1 September 2026</div><h3>Intern — Bank Alfalah</h3><p class="lead" style="margin:6px 0 0">Professional internship experience in a banking environment, developing exposure to organizational processes, professional communication, and the practical business environment.</p></div></div></section>
+
+<section id="projects" class="rv"><div class="eyebrow">Machine Learning Projects</div><h2>Featured Project</h2>
+<div class="card"><span class="chip">Supervised Learning</span><span class="chip">Binary Classification</span><span class="chip">Decision Tree Classifier</span><span class="chip">Synthetic Demonstration Dataset</span>
+<h3 style="font-size:1.6rem;margin:12px 0 4px">FMCG Excess Inventory Risk Prediction</h3><p class="sub" style="font-size:1rem">Decision-Tree-Based Excess Inventory Risk Prediction for FMCG Inventory Management</p>
+<p class="tag"><b>Inventory → Data → Machine Learning → Risk Prediction → Business Decision</b></p>
+<div class="grid g2" style="gap:12px"><p><b>Problem</b><br>Excess inventory increases holding costs and ties up working capital.</p><p><b>Approach</b><br>Supervised binary classification using a Decision Tree.</p>
+<p><b>Input</b><br>Inventory, sales, demand, replenishment, reorder, lead time, promotion and seasonality features.</p><p><b>Output</b><br>7-day excess inventory risk prediction. Target: <code>Excess_Inventory_Risk_7D</code> (1 = risk, 0 = no risk).</p>
+<p><b>Business Value</b><br>Helps inventory teams identify potentially risky products earlier and support better inventory decisions.</p><p><b>Includes</b><br>Dataset, data analysis, ML model, risk prediction, product risk status, dashboard concept, GitHub repository.</p></div>
+<div style="margin:10px 0"><span class="chip">Current Stock</span><span class="chip">Sales Velocity</span><span class="chip">Demand Variability</span><span class="chip">Previous Replenishment</span><span class="chip">Reorder Level</span><span class="chip">Lead Time</span><span class="chip">Promotion Status</span><span class="chip">Seasonality</span></div>
+<a class="btn" href="https://github.com/hafsarasheed709-jpg/fmcg-excess-inventory-risk-prediction-" target="_blank" rel="noopener">View Project</a> <a class="btn o" href="https://github.com/hafsarasheed709-jpg" target="_blank" rel="noopener">GitHub Repository</a> <a class="btn o" href="#sim">Live Simulator ↓</a>
+<p class="note">This project uses a synthetic demonstration dataset. Real business data would be required for real-world deployment and validation.</p></div>
+<h2 style="margin-top:50px">More Projects</h2><div class="grid g3" id="pg"></div></section>
+
+<section id="sim" class="rv"><div class="eyebrow">Live Simulation</div><h2>Machine Learning in Action – FMCG Inventory Risk Simulator</h2>
+<p class="lead">Move the sliders and watch the risk update instantly. It illustrates the logic of my FMCG Excess Inventory Risk Prediction project.</p>
+<p class="note" style="margin:0 0 20px"><b>Illustrative simulation.</b> This is a transparent rule-based scoring model for teaching purposes. It is not connected to my trained Decision Tree and does not output its predictions.</p>
+<div class="sim"><div class="card" id="ctl"></div>
+<div class="card gw"><svg viewBox="0 0 200 118"><path d="M20 100A80 80 0 0 1 180 100" fill="none" stroke="#12284d" stroke-width="16" stroke-linecap="round"/><path id="gf" d="M20 100A80 80 0 0 1 180 100" fill="none" stroke="#34d399" stroke-width="16" stroke-linecap="round" stroke-dasharray="251.3" stroke-dashoffset="251.3"/><g id="nd"><line x1="100" y1="100" x2="100" y2="34" stroke="#fff" stroke-width="3" stroke-linecap="round"/></g><circle cx="100" cy="100" r="7" fill="#fff"/><text x="12" y="116" fill="#9db4d6" font-size="9">0</text><text x="176" y="116" fill="#9db4d6" font-size="9">100</text></svg>
+<div id="sc">0</div><div id="bd">Low Risk</div>
+<div class="kp"><div>Stock coverage<b id="cv">0</b></div><div>Reorder ratio<b id="rr">0</b></div></div>
+<p id="ex" style="color:var(--mut);font-size:.92rem"></p><div class="act" id="ac"></div></div></div>
+<div class="pipe" id="pipe"></div>
+<div class="grid g2"><div class="card"><h3>What drives the score?</h3><div class="bars" id="bars"></div><p class="note">Points contributed by each factor (max 55 / 25 / 20).</p></div>
+<div class="card"><h3>Sensitivity curve</h3><div class="tabs" id="tb"></div><canvas class="ch" id="sn"></canvas><p class="note">Risk score as one input varies while the others stay fixed. White dot = current setting.</p></div></div></section>
+
+<section id="lab" class="rv"><div class="eyebrow">Math &amp; ML Lab</div><h2>Decision Tree Concept</h2>
+<p class="lead">A simplified tree to show how rules split inventory cases into Low, Moderate and High risk. Pick an example and watch it travel through the tree.</p>
+<div class="card" style="margin-bottom:20px;background:#000"><h3>Data Points Flowing Through a Decision Tree</h3><canvas class="ch" id="tc" style="height:440px"></canvas><button class="btn o" id="tr" style="padding:6px 16px">Restart</button>
+<p class="note">Original animation using synthetic points styled after the classic Iris dataset (3 species). Concept illustration only, not my FMCG model.</p></div>
+<div class="card"><div class="tabs" id="tp"></div><div style="overflow-x:auto"><svg id="tree" viewBox="0 0 980 350" style="min-width:700px;width:100%"></svg></div>
+<p class="note">Conceptual teaching illustration with simplified thresholds. It does not show the splits of my trained model.</p></div>
+
+<h2 style="margin-top:60px">Interactive Mathematical Graph</h2>
+<div class="card"><div class="tabs" id="gt"></div><canvas class="ch" id="gc" style="height:280px"></canvas>
+<div class="grid g2" style="margin-top:10px"><div class="sl" id="s1"><label><span id="l1"></span><b id="v1"></b></label><input type="range" id="r1"></div><div class="sl" id="s2"><label><span id="l2"></span><b id="v2"></b></label><input type="range" id="r2"></div></div>
+<p class="note" id="gn"></p></div>
+
+<h2 style="margin-top:60px">Machine Learning Workflow</h2><p class="lead">Click any stage. The workflow also plays automatically.</p>
+<div class="wf" id="wf"></div><p id="wd"></p></section>
+
+<section id="apps" class="rv"><div class="eyebrow">Apps &amp; GitHub Projects</div><h2>Apps and AI Projects</h2><p class="lead">Practical apps built through AI-assisted development.</p><div class="grid g3" id="ap"></div>
+<div class="card" style="margin-top:30px"><div class="eyebrow">Academic Project / Presentation</div><h3>Functional Analysis in Action: Exploring Its Applications in Artificial Intelligence and Beyond</h3><p class="lead" style="margin:8px 0 0">An academic poster and presentation connecting Functional Analysis with Artificial Intelligence and practical applications, exploring how abstract mathematical structures support modern AI ideas. (See the Fourier approximation graph above.)</p></div></section>
+
+<section id="reports" class="rv"><div class="eyebrow">Academic Work</div><h2>Semester VII Progress Report</h2><p class="lead">My three-month progress report (September–November 2026) covering Machine Learning, Generative AI and Optimization Theory.</p>
+<div class="grid g2"><div class="card"><h3>My Progress Report</h3><p class="lead" style="font-size:.92rem">Read it here or download the original PDF.</p><button class="btn" id="vr">View Report</button> <a class="btn o" href="reports/Hafsa_Rasheed_Progress_Report.pdf" target="_blank" rel="noopener">Download PDF</a></div>
+<div class="card"><h3>Class Reports Directory</h3><p class="lead" style="font-size:.92rem">Interactive directory of the class Semester VII progress reports, with search, filters and a view option for every report.</p><a class="btn" href="class-reports/index.html">Open Class Reports</a></div></div>
+<dialog id="dg"><button class="btn o" id="cx" style="float:right;padding:4px 14px">Close</button><h3>Progress Report: Hafsa Rasheed</h3><pre id="rt" style="white-space:pre-wrap;overflow:auto;max-height:62vh;margin-top:14px;font:14px/1.6 Inter,sans-serif;color:var(--mut)"></pre></dialog></section>
+<section id="skills" class="rv"><div class="eyebrow">Skills</div><h2>Mathematics and Technical Skills</h2><p class="lead">A practical skill set built through coursework and hands-on projects.</p><div class="grid g3" id="sk"></div>
+<h2 style="margin-top:50px">Learning → Applying → Building</h2><p class="lead">My approach is to learn the concepts, apply them to real datasets, and build practical projects.</p>
+<div class="grid g3"><div class="card"><h3>Learning</h3><p class="lead" style="margin:0">Understand the mathematics behind the method.</p></div><div class="card"><h3>Applying</h3><p class="lead" style="margin:0">Test ideas on datasets and analyze results.</p></div><div class="card"><h3>Building</h3><p class="lead" style="margin:0">Turn them into practical, usable projects.</p></div></div></section>
+
+<section class="rv"><div class="grid g2"><div class="card"><div class="eyebrow">GitHub</div><h3>Code &amp; Project Repository</h3><p class="lead">My main GitHub project is <b>FMCG Excess Inventory Risk Prediction</b>, including the dataset, analysis, and model.</p><a class="btn" href="https://github.com/hafsarasheed709-jpg" target="_blank" rel="noopener">View My GitHub</a></div>
+<div class="card"><div class="eyebrow">LinkedIn</div><h3>Learning in Public</h3><p class="lead">I share my academic and machine learning work on LinkedIn as I learn and build.</p><a class="btn" href="https://www.linkedin.com/in/hafsa-rashid-a07909430" target="_blank" rel="noopener">Connect with me on LinkedIn</a></div></div>
+<div class="card" style="margin-top:20px"><div class="eyebrow">Career Goals</div><h2>Where I'm Heading</h2><p class="lead" style="margin:0">I want to become an industry-oriented Machine Learning professional who can solve real business problems using data, mathematics, and machine learning.</p><p class="tag"><b>Mathematics foundation → Industry-oriented ML professional</b></p></div></section>
+
+<section id="contact" class="rv"><div class="eyebrow">Contact</div><h2>Let's Connect</h2><p class="lead">Open to learning opportunities, internships, and conversations about mathematics, data, and machine learning.</p>
+<div class="grid g3"><div class="card"><b>Email</b><br><a href="mailto:hafsarasheed709@gmail.com">hafsarasheed709@gmail.com</a></div><div class="card"><b>LinkedIn</b><br><a href="https://www.linkedin.com/in/hafsa-rashid-a07909430" target="_blank" rel="noopener">www.linkedin.com/in/hafsa-rashid-a07909430</a></div><div class="card"><b>GitHub</b><br><a href="https://github.com/hafsarasheed709-jpg" target="_blank" rel="noopener">github.com/hafsarasheed709-jpg</a></div><div class="card"><b>Location</b><br>Multan, Punjab, Pakistan</div></div></section>
+<footer>© 2026 Hafsa Rasheed · BS Mathematics, BZU Multan</footer>
+
+<script>
+const $=i=>document.getElementById(i),cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),H=(t,c)=>{const e=document.createElement('div');e.className=c||'';e.innerHTML=t;return e};
+$('mb').onclick=()=>$('nv').classList.toggle('o');$('nv').onclick=()=>$('nv').classList.remove('o');
+// reveal + counters
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');e.target.querySelectorAll('[data-n]').forEach(n=>{let t=+n.dataset.n,i=0;const k=setInterval(()=>{n.textContent=++i;if(i>=t)clearInterval(k)},120)});io.unobserve(e.target)}}),{threshold:.1});
+document.querySelectorAll('.rv').forEach(e=>io.observe(e));
+// hero canvas: floating math symbols
+(()=>{const c=$('hc'),x=c.getContext('2d');let W,Hh;const sy=['∑','∫','∇','π','λ','σ(x)','∂f/∂x','f:X→Y','θ','∞','argmin','μ','‖x‖'];let P=[];
+const rs=()=>{W=c.width=c.offsetWidth;Hh=c.height=c.offsetHeight;P=Array.from({length:Math.min(26,W/45|0)},()=>({x:Math.random()*W,y:Math.random()*Hh,s:sy[Math.random()*sy.length|0],v:.15+Math.random()*.4,z:14+Math.random()*22}))};rs();addEventListener('resize',rs);let t=0;
+(function f(){x.clearRect(0,0,W,Hh);t+=.015;x.strokeStyle='#4da3ff33';x.lineWidth=2;x.beginPath();for(let i=0;i<=W;i+=6){const y=Hh*.78+Math.sin(i/90+t)*28+Math.sin(i/37-t*1.7)*9;i?x.lineTo(i,y):x.moveTo(i,y)}x.stroke();
+P.forEach(p=>{p.y-=p.v;if(p.y<-30){p.y=Hh+30;p.x=Math.random()*W}x.font=p.z+'px Cambria Math,serif';x.fillStyle='rgba(124,192,255,'+(.1+p.z/120)+')';x.fillText(p.s,p.x+Math.sin(t+p.y/60)*10,p.y)});requestAnimationFrame(f)})()})();
+// project cards
+const L=(u,t)=>`<a href="${u}" target="_blank" rel="noopener">${t} →</a>`,G='https://github.com/hafsarasheed709-jpg';
+const PR=[['Career Compass AI','Python · Streamlit','Career and skill guidance platform with a rule-based recommender, SQLite storage, Plotly charts and PDF reports.',L(G,'View GitHub profile')],['NOVA AI','Web App','An AI-powered platform designed to provide smart, efficient, and personalized solutions.',L('https://ai.studio/apps/9a48f9cf-d4a7-47c6-893d-2bf1b94207cc','Open App')],['Scientific Calculator','Web App','A scientific calculator app built with AI-assisted development.',L('https://ai.studio/apps/48d80db8-f86f-41fb-a79f-c46217a812b8','Open App')],['Spam Detection ML','Python','Text classification project for spam detection using Naive Bayes and Machine Learning.',L(G+'/spam-detection-ml','View on GitHub')],['House Price Project','Python','House price project built in Python.',L(G+'/house_price.py','View on GitHub')],['Helping Hands NGO','HTML','Website project for an NGO, built with HTML.',L(G+'/Helping-hands-NGO','View on GitHub')]];
+const mk=(a)=>`<span class="chip">${a[1]}</span><h3 style="margin:10px 0 6px">${a[0]}</h3><p class="lead" style="margin:0 0 12px;font-size:.92rem">${a[2]}</p>${a[3]}`;
+$('pg').innerHTML=PR.map(a=>`<div class="card">${mk(a)}</div>`).join('');
+$('ap').innerHTML=[PR[2],PR[1],['Class Reports Directory','HTML','Standalone interactive HTML directory with search, filters and separate report pages, built as a class project. Open it from the Semester VII Progress Report section.',''],['NOVA AI Chatbot','TypeScript','AI-powered chatbot built using Google AI Studio.',L(G+'/nova-ai-chatbot','View on GitHub')],PR[3],PR[4],PR[5]].map(a=>`<div class="card">${mk(a)}</div>`).join('');
+const SK={Technical:'Python,Machine Learning,Data Analysis,NumPy,Pandas,Matplotlib,Scikit-learn,Streamlit,Git,GitHub,HTML/CSS basics,Excel','Machine Learning':'Supervised Learning,Binary Classification,Decision Trees,Dataset Analysis,Model Evaluation,Feature Analysis,Risk Prediction',Mathematics:'Optimization Theory,Game Theory,Functional Analysis,Real Analysis,Algebra,Applied Mathematics',AI:'Generative AI,AI Applications,AI-assisted Development',Professional:'Problem Solving,Analytical Thinking,Mathematical Reasoning,Research,Communication,Presentation'};
+$('sk').innerHTML=Object.entries(SK).map(([k,v])=>`<div class="card"><h3>${k}</h3>${v.split(',').map(s=>`<span class="chip">${s}</span>`).join('')}</div>`).join('');
+// ===== simulator =====
+const IN=[['st','Current Stock',20,300,180,'units'],['ds','Average Daily Sales',1,30,6,'units/day'],['dv','Demand Variability',0,100,40,'%'],['rl','Reorder Level',10,200,60,'units']];
+$('ctl').innerHTML='<h3 style="margin-bottom:16px">Inventory inputs</h3>'+IN.map(a=>`<div class="sl"><label>${a[1]}<b><span id="o${a[0]}"></span> ${a[5]}</b></label><input type="range" id="${a[0]}" min="${a[2]}" max="${a[3]}" value="${a[4]}"></div>`).join('')+'<p class="note">Score = 55% stock coverage + 25% stock vs reorder level + 20% demand variability (weighted when coverage is high).</p>';
+const model=(s,d,v,r)=>{const cov=s/d,c=cl((cov-10)/50),g=cl((s/r-1)/4),vv=v/100*Math.min(1,cov/30);return{cov,ratio:s/r,pts:[55*c,25*g,20*vv],sc:Math.round(55*c+25*g+20*vv*1)}};
+const BAND=s=>s<35?['Low Risk','#34d399','#0f4d3a']:s<65?['Moderate Risk','#fbbf24','#5a4410']:['High Risk','#f87171','#5c1d1d'];
+const ACT={'Low Risk':'Maintain the current replenishment plan and keep monitoring sales.','Moderate Risk':'Review the next order, slow replenishment and watch sales for the coming week.','High Risk':'Pause new orders, consider a promotion or transfer to move stock, and review the reorder level.'};
+$('pipe').innerHTML=['Inventory Data','Feature Analysis','Decision Tree Concept','Risk Prediction','Business Decision'].map((t,i)=>`<div class="ps" id="p${i}"><b>${i+1}. ${t}</b><span id="pt${i}"></span></div>`).join('');
+let sw='st',tm;const V=()=>IN.map(a=>+$(a[0]).value);
+const RNG={st:[20,300],ds:[1,30],dv:[0,100],rl:[10,200]},NM={st:'Current stock',ds:'Daily sales',dv:'Variability',rl:'Reorder level'};
+$('tb').innerHTML=Object.keys(NM).map(k=>`<button data-k="${k}" class="${k==sw?'on':''}">${NM[k]}</button>`).join('');
+$('tb').onclick=e=>{if(e.target.dataset.k){sw=e.target.dataset.k;[...$('tb').children].forEach(b=>b.classList.toggle('on',b.dataset.k==sw));draw()}};
+function draw(){const c=$('sn'),w=c.width=c.offsetWidth*2,h=c.height=420,x=c.getContext('2d'),v=V(),i=IN.findIndex(a=>a[0]==sw),[lo,hi]=RNG[sw];x.scale(1,1);
+const f=t=>{const u=[...v];u[i]=t;return model(...u).sc},X=t=>40+(t-lo)/(hi-lo)*(w-70),Y=s=>h-40-s/100*(h-70);
+x.fillStyle='#9db4d6';x.font='20px Inter';[35,65].forEach(s=>{x.strokeStyle='#1d3a6b';x.setLineDash([8,8]);x.beginPath();x.moveTo(40,Y(s));x.lineTo(w-20,Y(s));x.stroke();x.fillText(s,6,Y(s)+6)});x.setLineDash([]);
+x.fillText(lo,40,h-10);x.fillText(hi,w-60,h-10);x.beginPath();for(let k=0;k<=60;k++){const t=lo+(hi-lo)*k/60;k?x.lineTo(X(t),Y(f(t))):x.moveTo(X(t),Y(f(t)))}x.strokeStyle='#4da3ff';x.lineWidth=4;x.stroke();x.lineTo(X(hi),Y(0));x.lineTo(X(lo),Y(0));x.fillStyle='#4da3ff22';x.fill();
+x.beginPath();x.arc(X(v[i]),Y(f(v[i])),10,0,7);x.fillStyle='#fff';x.fill()}
+function upd(){const v=V();IN.forEach((a,i)=>$('o'+a[0]).textContent=v[i]);const m=model(...v),[b,col,bg]=BAND(m.sc),[s,d,dv,r]=v;
+$('gf').style.strokeDashoffset=251.3*(1-m.sc/100);$('gf').style.stroke=col;$('nd').style.transform=`rotate(${m.sc*1.8-90}deg)`;$('sc').textContent=m.sc;$('sc').style.color=col;$('bd').textContent=b;$('bd').style.cssText=`background:${bg};color:${col}`;
+$('cv').textContent=m.cov.toFixed(1)+' days';$('rr').textContent=m.ratio.toFixed(1)+'×';
+const top=['stock coverage','stock well above the reorder level','demand variability'][m.pts.indexOf(Math.max(...m.pts))];
+$('ex').textContent=m.sc<8&&s<=r?`Stock (${s}) is at or below the reorder level (${r}), so excess is unlikely. The bigger concern here is running short.`:`At ${d} units/day, ${s} units last about ${m.cov.toFixed(0)} days. The largest driver of this score is ${top}${dv>60?'; high variability makes sales harder to predict':''}.`;
+$('ac').innerHTML='<b>Suggested action:</b> '+(s<=r?'Stock is at or below the reorder level: plan replenishment. ':'')+ACT[b];
+$('bars').innerHTML=['Stock coverage','Stock vs reorder level','Demand variability'].map((n,k)=>`<div class="r"><span>${n}</span><div class="tr"><i style="width:${m.pts[k]/[55,25,20][k]*100}%"></i></div><b>${m.pts[k].toFixed(0)}</b></div>`).join('');
+const tx=[`Stock ${s}, sales ${d}/day`,`Coverage ${m.cov.toFixed(0)}d, ratio ${m.ratio.toFixed(1)}×`,`Rules split on coverage, reorder gap, variability`,`Score ${m.sc}/100 · ${b}`,ACT[b].split(',')[0].split(' and ')[0]];tx.forEach((t,i)=>$('pt'+i).textContent=t);
+clearTimeout(tm);[0,1,2,3,4].forEach(i=>setTimeout(()=>{document.querySelectorAll('.ps').forEach((e,j)=>e.classList.toggle('on',j==i))},i*160));tm=setTimeout(()=>document.querySelectorAll('.ps').forEach(e=>e.classList.add('on')),900);draw()}
+IN.forEach(a=>$(a[0]).addEventListener('input',upd));addEventListener('resize',draw);upd();
+// ===== decision tree =====
+const N={A:[470,40,'Coverage > 30 days?'],B:[235,130,'Stock > 1.5× reorder?'],D:[705,130,'Stock > 2.5× reorder?'],C:[350,220,'Variability > 50%?'],E:[820,220,'Coverage > 60 days?'],L1:[110,220,'Low'],M1:[590,220,'Moderate'],M2:[270,310,'Moderate'],L2:[430,310,'Low'],Hh:[740,310,'High'],M3:[900,310,'Moderate']};
+const ED=[['A','B','No'],['A','D','Yes'],['B','L1','No'],['B','C','Yes'],['D','M1','No'],['D','E','Yes'],['C','M2','Yes'],['C','L2','No'],['E','Hh','Yes'],['E','M3','No']];
+let sv='';ED.forEach(([a,b,l])=>{const p=N[a],q=N[b];sv+=`<path class="ed" id="e${a}${b}" d="M${p[0]} ${p[1]+20}C${p[0]} ${(p[1]+q[1])/2+10},${q[0]} ${(p[1]+q[1])/2},${q[0]} ${q[1]-20}"/><text class="el" x="${(p[0]+q[0])/2+(q[0]<p[0]?-10:10)}" y="${(p[1]+q[1])/2+4}">${l}</text>`});
+Object.entries(N).forEach(([k,[x,y,t]])=>{const lf=t.length<10;sv+=`<g class="nd ${lf?'lf '+t:''}" id="n${k}"><rect x="${x-(lf?55:80)}" y="${y-20}" width="${lf?110:160}" height="40" rx="${lf?20:8}"/><text x="${x}" y="${y+4}">${t}</text></g>`});$('tree').innerHTML=sv;
+const EX=[['Fast-moving item',[90,15,25,60]],['Variable-demand item',[150,6,70,60]],['Post-promo overstock',[280,3,80,50]]];
+const walk=([s,d,v,r])=>{const cv=s/d,p=['A'];if(cv<=30){p.push('B');if(s>1.5*r){p.push('C',v>50?'M2':'L2')}else p.push('L1')}else{p.push('D');if(s>2.5*r){p.push('E',cv>60?'Hh':'M3')}else p.push('M1')}return p};
+$('tp').innerHTML=EX.map((e,i)=>`<button data-i="${i}">${e[0]}</button>`).join('')+'<a href="#sim" id="ld" style="font-size:.8rem;align-self:center;margin-left:8px"></a>';
+$('tp').onclick=e=>{const i=e.target.dataset.i;if(i==null)return;[...$('tp').querySelectorAll('button')].forEach(b=>b.classList.toggle('on',b.dataset.i==i));document.querySelectorAll('.on:not(button):not(.ps)').forEach(n=>n.classList.remove('on'));const val=EX[i][1],p=walk(val);
+$('ld').textContent='Load these values into the simulator →';$('ld').onclick=()=>IN.forEach((a,k)=>{$(a[0]).value=val[k]}) || upd();$('ld').addEventListener('click',()=>setTimeout(upd,0));
+p.forEach((id,k)=>setTimeout(()=>{$('n'+id).classList.add('on');if(k)$('e'+p[k-1]+id).classList.add('on')},k*450))};
+$('tp').querySelector('button').click();
+// ===== flowing tree =====
+(()=>{const c=$('tc'),x=c.getContext('2d');let W,Hh;const rs=()=>{W=c.width=c.offsetWidth*2;Hh=c.height=c.offsetHeight*2};rs();addEventListener('resize',rs);
+const P={r:[.5,.1],a:[.68,.34],b:[.52,.58],S:[.2,.55],Ve:[.34,.86],Vi1:[.68,.86],Vi2:[.88,.62]},E=[['r','S'],['r','a'],['a','b'],['a','Vi2'],['b','Ve'],['b','Vi1']],Q={r:'Petal length < 2.5?',a:'Petal width < 1.8?',b:'Petal length < 5?'},C={S:'#22e07a',Ve:'#ff2aa8',Vi1:'#19d3ff',Vi2:'#19d3ff'},NM={S:'Setosa',Ve:'Versicolor',Vi1:'Virginica',Vi2:'Virginica'};
+const R=()=>{const u=Math.random();return u<.33?['r','S']:u<.66?['r','a','b','Ve']:Math.random()<.7?['r','a','Vi2']:['r','a','b','Vi1']};
+let ps=[],D={S:[],Ve:[],Vi1:[],Vi2:[]},hot={};$('tr').onclick=()=>{D={S:[],Ve:[],Vi1:[],Vi2:[]};ps=[]};
+setInterval(()=>{if(!document.hidden&&ps.length<35)ps.push({p:R(),i:0,t:0})},150);
+const X=k=>P[k][0]*W,Y=k=>P[k][1]*Hh;
+(function f(){x.clearRect(0,0,W,Hh);E.forEach(([a,b])=>{const h=hot[a+b]||0;hot[a+b]=h*.96;x.strokeStyle=h>.05?`rgba(255,80,170,${.35+h*.65})`:'#555';x.lineWidth=5;x.beginPath();x.moveTo(X(a),Y(a));x.lineTo(X(b),Y(b));x.stroke()});
+Object.keys(D).forEach(k=>D[k].forEach(d=>{x.strokeStyle=C[k];x.lineWidth=d.s/3;x.beginPath();x.arc(X(k)+d.x,Y(k)+d.y+50,d.s,0,7);x.stroke()}));
+ps=ps.filter(q=>{const a=q.p[q.i],b=q.p[q.i+1];q.t+=.025;x.fillStyle=C[q.p[q.p.length-1]];x.beginPath();x.arc(X(a)+(X(b)-X(a))*q.t,Y(a)+(Y(b)-Y(a))*q.t,9,0,7);x.fill();
+if(q.t>=1){hot[a+b]=1;q.t=0;q.i++;if(q.i>=q.p.length-1){const L=q.p[q.i],d=D[L];if(d.length<30){const g=Math.random()*6.28,r=Math.sqrt(Math.random())*Math.min(W,Hh)*.09;d.push({x:Math.cos(g)*r,y:Math.sin(g)*r,s:5+Math.random()*9})}return false}}return true});
+Object.keys(P).forEach(k=>{if(Q[k]){x.strokeStyle='#fff';x.lineWidth=4;x.beginPath();x.arc(X(k),Y(k),26,0,7);x.stroke();x.fillStyle='#fff';x.font='32px Inter';x.textAlign='center';x.fillText('+',X(k),Y(k)+11);x.font='22px Inter';x.fillStyle='#9db4d6';x.fillText(Q[k],X(k),Y(k)-40)}else{x.fillStyle=C[k];x.font='22px Inter';x.textAlign='center';x.fillText(NM[k],X(k),Y(k)+Math.min(W,Hh)*.17)}});requestAnimationFrame(f)})()})();
+// ===== math graph =====
+const GM={sig:{n:'Sigmoid σ(wx+b)',p:[['Weight w',-5,5,2,.1],['Bias b',-5,5,0,.1]],note:'The logistic function turns a score into a probability between 0 and 1, the idea behind classifiers f : X → {0, 1}. Threshold at 0.5.'},gd:{n:'Gradient descent',p:[['Learning rate',.05,1,.2,.05],['Start x',-4,4,3.5,.1]],note:'Minimising f(x) = x² by repeating x ← x − η·f′(x). Dots show each step; try η close to 1.'},fo:{n:'Fourier approximation',p:[['Number of terms',1,30,3,1]],note:'Partial Fourier sums approximate a square wave: a Functional Analysis idea (approximation in L²) used throughout applied mathematics.'}};let gm='sig';
+$('gt').innerHTML=Object.entries(GM).map(([k,g])=>`<button data-k="${k}">${g.n}</button>`).join('');
+function gset(k){gm=k;const g=GM[k];[...$('gt').children].forEach(b=>b.classList.toggle('on',b.dataset.k==k));[1,2].forEach(i=>{const p=g.p[i-1];$('s'+i).style.display=p?'':'none';if(p){$('l'+i).textContent=p[0];const r=$('r'+i);r.min=p[1];r.max=p[2];r.step=p[4];r.value=p[3]}});$('gn').textContent=g.note;gd()}
+$('gt').onclick=e=>e.target.dataset.k&&gset(e.target.dataset.k);['r1','r2'].forEach(i=>$(i).oninput=gd);
+function gd(){const c=$('gc'),w=c.width=c.offsetWidth*2,h=c.height=560,x=c.getContext('2d'),a=+$('r1').value,b=+$('r2').value;$('v1').textContent=a;$('v2').textContent=b;
+let xl,xh,yl,yh,f;if(gm=='sig'){[xl,xh,yl,yh]=[-6,6,-.1,1.1];f=t=>1/(1+Math.exp(-(a*t+b)))}else if(gm=='gd'){[xl,xh,yl,yh]=[-5,5,-1,25];f=t=>t*t}else{[xl,xh,yl,yh]=[-2*Math.PI,2*Math.PI,-1.6,1.6];f=t=>{let s=0;for(let k=1;k<=2*a;k+=2)s+=4/(Math.PI*k)*Math.sin(k*t);return s}}
+const X=t=>(t-xl)/(xh-xl)*w,Y=t=>h-(t-yl)/(yh-yl)*h;x.strokeStyle='#1d3a6b';x.lineWidth=2;x.beginPath();x.moveTo(X(xl),Y(0));x.lineTo(X(xh),Y(0));x.moveTo(X(0),Y(yl));x.lineTo(X(0),Y(yh));x.stroke();
+if(gm=='sig'){x.setLineDash([10,10]);x.beginPath();x.moveTo(0,Y(.5));x.lineTo(w,Y(.5));x.stroke();x.setLineDash([])}
+if(gm=='fo'){x.strokeStyle='#9db4d6';x.setLineDash([10,8]);x.beginPath();[[xl,-1],[-Math.PI,-1],[-Math.PI,1],[0,1],[0,-1],[Math.PI,-1],[Math.PI,1],[xh,1]].forEach(([p,q],i)=>i?x.lineTo(X(p),Y(q)):x.moveTo(X(p),Y(q)));x.stroke();x.setLineDash([])}
+x.beginPath();for(let i=0;i<=400;i++){const t=xl+(xh-xl)*i/400;i?x.lineTo(X(t),Y(f(t))):x.moveTo(X(t),Y(f(t)))}x.strokeStyle='#4da3ff';x.lineWidth=5;x.stroke();
+if(gm=='gd'){let p=b;for(let i=0;i<12;i++){x.beginPath();x.arc(X(p),Y(f(p)),11-i*.6,0,7);x.fillStyle=`hsl(${210-i*8},90%,${75-i*2}%)`;x.fill();p-=a*2*p}}}
+gset('sig');
+$('rt').textContent="BAHAUDDIN ZAKARIYA UNIVERSITY, MULTAN\nPROGRESSIVE REPORT\nThree-Month Progress Report (September\u2013November 2026)\n25 November 2026\nName: Hafsa Rasheed\nProgram: BS Mathematics\nUniversity: Bahauddin Zakariya University, Multan\nReport Period: Sept\u2013Nov 2026\nSubject\nProject / Key Activities\nStatus\nA. Fundamentals of\nMachine Learning\n\u2022 Studied core ML concepts, supervised learning, classification, prediction, model training and\nevaluation.\n\u2022 FMCG Excess Inventory Risk Prediction: Developed a decision-tree-based model to identify\nexcess-inventory risk using stock, sales, demand variability, replenishment and related features.\n\u2022 Generated and explored data; trained and evaluated models using accuracy, precision, recall and\nF1-score.\n\u2022 Developed ML learning resources and an interactive learning/portfolio website.\nFMCG Inventory Risk\nProject: In Progress\nLearning Website &\nPortfolio: Developed\nB. Generative AI\n\u2022 Explored LLMs, prompt engineering, AI assistants, chatbot workflows, APIs and agent-based\nconcepts.\n\u2022 Built and experimented with AI applications using Google AI Studio, Gemini, Colab, Gradio and\nweb-development tools.\n\u2022 Developed Nova AI and other chatbot/application prototypes; explored prompt design, app\ncreation and deployment through Vercel/Gradio.\n\u2022 Practiced AI-assisted development, educational content generation and workflow automation.\nPractical Exploration &\nApp Development:\nOngoing\nC. Optimization Theory\n\u2022 Studied objective functions, constraints, feasible and optimal solutions, and mathematical\noptimization.\n\u2022 Practiced graphical and simplex-based problem solving, including Big-M and Two-Phase method\nconcepts.\n\u2022 Worked on identifying optimal, infeasible, unbounded and alternative-optimum cases.\n\u2022 Studied Transportation Models for resource allocation, including cost minimization and profit\nmaximization under supply and demand constraints.\n\u2022 Initiated planning for an applied transportation optimization project using mathematical modelling.\nCoursework & Problem\nSolving: Ongoing\nApplied Project Planning:\nInitiated\nD. Cryptography\n\u2022 Studied cryptographic foundations including RSA, modular arithmetic, prime numbers and\nmultiplicative order.\n\u2022 Practiced RSA computations, modular exponentiation and related key-parameter calculations.\n\u2022 Group Project \u2013 Digital Signatures: Working on a cryptographic digital-signature project,\nincluding mathematical foundations and development of a practical artifact.\nCoursework: Ongoing\nDigital Signatures Group\nProject: In Progress\nE. Game Theory\n\u2022 Studied normal-form and extensive-form games, payoff matrices and game trees.\n\u2022 Practiced pure and mixed strategies, dominant strategies, Nash equilibrium and subgame-perfect\nNash equilibrium (SPNE).\nCoursework & Analysis:\nOngoing\nF. Translation of the\nHoly Qur\u2019an VII\n\u2022 Continued study and translation of Qur\u2019anic text, including Surah Yusuf; worked on word-by-word\nmeanings and vocabulary/root-word understanding.\nCoursework: Ongoing\nProfessional Portfolio & Project Links\nPortfolio Website\nhafsarasheed709-jpg.github.io/Hafsa-Ras\nheed-_portflio_-Mathematics-Machine-Le\narning-/\nGitHub\ngithub.com/hafsarasheed709-jpg\nCareer Compass\ncareer-compass-flat-2fuom6m5zwzzchmg\nntgd2w.streamlit.app/\nNova AI\nnova-ai-1336.ai.studio\nLinkedIn Professional Development: Sharing learning progress, mathematical concepts, AI/ML projects and practical development work.";$('vr').onclick=()=>$('dg').showModal();$('cx').onclick=()=>$('dg').close();
+// ===== workflow =====
+const WF=[['Problem','Define the business question: which products may hold excess stock?'],['Data','Collect inventory, sales, demand, replenishment and reorder records.'],['Clean & Explore','Check missing values, duplicates and patterns before modelling.'],['Features','Choose inputs such as stock, sales velocity and variability.'],['Train','Fit a Decision Tree classifier on the training data.'],['Evaluate','Test on unseen data and review the model honestly.'],['Decide','Turn predicted risk into an inventory action.']];
+$('wf').innerHTML=WF.map((s,i)=>`<button data-i="${i}">${s[0]}</button>${i<6?'<span>→</span>':''}`).join('');let wi=0,wt;
+const wset=i=>{wi=i;[...$('wf').querySelectorAll('button')].forEach(b=>b.classList.toggle('on',b.dataset.i==i));$('wd').textContent=WF[i][1]};
+$('wf').onclick=e=>{if(e.target.dataset.i){clearInterval(wt);wset(+e.target.dataset.i)}};wset(0);wt=setInterval(()=>wset((wi+1)%7),2200);
+</script></body></html>
